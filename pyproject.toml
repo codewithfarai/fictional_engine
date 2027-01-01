@@ -1,6 +1,6 @@
 [project]
 name = "fictional-engine"
-version = "0.1.0"
+version = "0.1.1"
 description = "DBaaS on Hetzner Cloud: Terraform + K3s + Ansible, with a Python control plane"
 authors = [
     { name = "Farai Wande", email = "codewithfarai@gmail.com" },
