@@ -1,0 +1,6 @@
+---
+# Install with: uv run ansible-galaxy collection install -r ansible/requirements.yml
+collections:
+  - name: hetzner.hcloud
+  - name: kubernetes.core
+  - name: community.general
